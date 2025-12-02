@@ -1,0 +1,115 @@
+/* ===== ОБЩИЙ КОНТЕЙНЕР ===== */
+.steps-wrapper {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.steps-wrapper h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ===== ФОРМА ===== */
+.steps-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.steps-form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.steps-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Кнопка добавить / OK */
+.steps-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1976d2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.steps-form button:hover {
+  background-color: #145ea8;
+}
+
+/* ===== ТАБЛИЦА ===== */
+.steps-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.steps-table th,
+.steps-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.steps-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+  text-align: left;
+}
+
+.steps-table td {
+  font-size: 15px;
+}
+
+.steps-table td:last-child {
+  width: 90px;
+  text-align: center;
+}
+
+/* ===== КНОПКИ ДЕЙСТВИЙ ===== */
+.edit-btn,
+.delete-btn {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px 6px;
+  margin: 0 3px;
+  color: #333;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  transition: background .2s;
+}
+
+.edit-btn:hover {
+  background: rgba(0, 128, 0, 0.1);
+}
+
+.delete-btn:hover {
+  background: rgba(255, 0, 0, 0.1);
+}
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 600px) {
+  .steps-wrapper {
+    margin: 20px;
+  }
+}
